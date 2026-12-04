@@ -1,8 +1,8 @@
 {
   "packageName": "ci.maxgames.boutique",
-  "versionCode": 26,
-  "versionName": "1.9.0",
-  "url": "https://asnfelix-code.github.io/Max-Games/android/MAX_GAMES.apk?version=26",
+  "versionCode": 27,
+  "versionName": "1.9.1",
+  "url": "https://asnfelix-code.github.io/Max-Games/android/MAX_GAMES.apk?version=27",
   "size": 4585384,
-  "sha256": "acb879b3a9f7b651ca6dd41a730b4b789cc303add00eeaade89471192bf6e500"
+  "sha256": "2704141c14df694fbb025ce536efe8f89a6e34e412a7ba593f52e947ade94938"
 }
