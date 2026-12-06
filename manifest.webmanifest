@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "MAX GAMES",
+  "short_name": "MAX GAMES",
+  "lang": "fr",
+  "description": "Boutique, gaming et gestion MAX GAMES · Abengourou Plateau",
+  "start_url": "./#boutique",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d1c16",
+  "icons": [
+    {
+      "src": "./max-games-pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./max-games-pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
